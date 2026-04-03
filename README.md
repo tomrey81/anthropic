@@ -9,7 +9,17 @@ A curated directory of high-quality plugins for Claude Code.
 - **`/plugins`** - Internal plugins developed and maintained by Anthropic
 - **`/external_plugins`** - Third-party plugins from partners and the community
 
-## Installation
+## Installing Claude Code
+
+To install Claude Code, run:
+
+```bash
+curl -fsSL https://claude.ai/install.sh | bash
+```
+
+This will download and install the Claude Code CLI on your system. Once installed, you can start Claude Code by running `claude` in your terminal.
+
+## Installing Plugins
 
 Plugins can be installed directly from this marketplace via Claude Code's plugin system.
 
